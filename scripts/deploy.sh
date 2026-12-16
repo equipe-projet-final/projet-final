@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 # Mettre a jour le depot
 git pull origin main
 
