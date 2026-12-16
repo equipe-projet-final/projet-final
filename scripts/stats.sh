@@ -21,7 +21,7 @@ echo "Requêtes : $(echo "$LOGS" | wc -l)"
 echo "Erreurs 404 : $(echo "$LOGS" | cut -d' ' -f9 | grep -c '^404$')"
 # IP la plus active (champ 1)
 echo "IP la plus active : $(echo "$LOGS" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -1 | tr -s ' ' | cut -d' ' -f3)"
-# Page la plus demandee (champ 7)
+# Afficher le resultat final : page la plus demandee (champ 7)
 echo "Page la plus demandée : $(echo "$LOGS" | cut -d' ' -f7 | sort | uniq -c | sort -rn | head -1 | tr -s ' ' | cut -d' ' -f3)"
 
 
