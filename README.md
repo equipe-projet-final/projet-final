@@ -42,6 +42,8 @@ Le site présente notre projet et test un déploiement avec Docker.
 
 ## Captures d'écran
 
+Ces captures ont été prises lors du test sur le serveur.
+
 ### deploy.sh : déploiement réussi
 
 ![deploy.sh](captures/deploy.png)
