@@ -38,3 +38,4 @@ Un site web est livré dans une image Docker, lancé dans un conteneur sur un se
 - Emma : le site (issue 1), `stats.sh` (issues 4 et 10), l'organisation GitHub.
 - Lydia : le Dockerfile (issue 2) et le README (issue 5).
 - Nazim : `deploy.sh` (issue 3) et la relecture des pull requests.
+Le site présente notre projet et test un déploiement avec Docker.
