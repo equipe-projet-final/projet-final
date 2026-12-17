@@ -39,3 +39,19 @@ Un site web est livré dans une image Docker, lancé dans un conteneur sur un se
 - Lydia : le Dockerfile (issue 2) et le README (issue 5).
 - Nazim : `deploy.sh` (issue 3) et la relecture des pull requests.
 Le site présente notre projet et test un déploiement avec Docker.
+
+## Captures d'écran
+
+Ces captures ont été prises lors du test sur le serveur.
+
+### deploy.sh : déploiement réussi
+
+![deploy.sh](captures/deploy.png)
+
+### stats.sh : statistiques du conteneur
+
+![stats.sh](captures/stats.png)
+
+### curl sur le domaine local
+
+![curl](captures/curl.png)
